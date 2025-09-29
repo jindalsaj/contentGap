@@ -1,0 +1,2 @@
+# contentGap
+competitive content gap
